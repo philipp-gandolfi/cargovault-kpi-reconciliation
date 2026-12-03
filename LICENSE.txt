@@ -1,0 +1,58 @@
+LICENSE
+CargoVault KPI Reconciliation · Gandolfi Insight · December 2026
+
+This repository is licensed under the company license of the Control Before Scale kit,
+reproduced below unchanged. Module M07 of Control Before Scale, whose reference calculations and
+MODEL data the tool downloads at run time, is not part of this repository and remains under the
+same license.
+
+----------------------------------------------------------------------------------------------
+
+LICENSE
+Control Before Scale kit · Gandolfi Insight · Edition 1.0 · December 2026
+
+Two licenses apply. In 03_Modules/M09_Conformance_Kit, the conformance kit, that is
+pyproject.toml, src/ and the Python files in tests/ of CW1_Engineering_Pack, is licensed under the
+Apache License 2.0, as stated in CW1_Engineering_Pack/LICENSE and CW1_Engineering_Pack/NOTICE;
+nothing below limits that license. Everything else in this kit, the rest of the M09 folder
+included, is licensed under the company license below. Package metadata in the modules names it as
+LicenseRef-GandolfiInsight-Company.
+
+
+COMPANY LICENSE
+
+1. Licensor. Gandolfi Insight, Pratteln, Switzerland.
+
+2. Licensee. The company that acquired this kit under a written agreement with Gandolfi Insight,
+   together with the companies it controls, that control it or that are under common control with
+   it (the group).
+
+3. Grant. The licensee may use, copy and change the licensed material for the internal purposes of
+   the group, including building, testing and running its own systems from it. Contractors may use
+   it for the group under a duty of confidentiality and only for the group's purposes; the licensee
+   may give them the parts their work requires.
+
+4. Limits. The licensee may not sell, sublicense, publish or otherwise pass on the licensed
+   material or a substantial part of it outside the group, with two exceptions: contractors under
+   section 3, and the vendor of the licensee's core system, which may receive the folder
+   03_Modules/M09_Conformance_Kit unchanged and use it only for the conformance and design work
+   agreed with the licensee. The license is not exclusive and cannot be transferred without the
+   written consent of Gandolfi Insight.
+
+5. Reference code and MODEL data. The modules are reference implementations. All data in them is
+   invented and marked MODEL. Before any use with real records, the licensee tests the code in its
+   own environment under its own approval process.
+
+6. No warranty. The licensed material is provided as is, without warranty of any kind. To the extent
+   the law allows, Gandolfi Insight is not liable for any damage that arises from its use.
+
+7. Third-party material. NOTICE.txt lists the material of others in this kit and the packages that
+   the setup installs. Their own licenses apply to them.
+
+8. Agreement. Where the written agreement under which the licensee acquired the kit says otherwise,
+   the agreement prevails. It also sets the governing law and the place of jurisdiction.
+
+9. Evaluation. Anyone may download, install and run the licensed material on their own computer,
+   unchanged or changed, for the sole purpose of evaluating it. This permits no production use, no
+   use with real records, no publication or passing on of the material and no use for a third
+   party. Section 6 applies.

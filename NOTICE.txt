@@ -1,0 +1,19 @@
+NOTICE
+CargoVault KPI Reconciliation · Gandolfi Insight · December 2026
+
+The tool downloads Control Before Scale (https://github.com/philipp-gandolfi/control-before-scale)
+at commit 90883d405226d02b1092b5f446eacdf20e240d92 and runs the two reference calculations of
+module M07 Every Number Has a Home from there, unchanged, on the module's MODEL sample data. No
+code or data of the kit is copied into this repository; the example reports in examples/ name
+files, lines and figures of that data. Before it runs, the tool checks every sample-data file
+against the kit's SHA256SUMS.txt.
+
+Package: pandas (BSD 3-Clause License), installed from the Python Package Index. Reference
+calculation A uses it; everything else uses only the Python standard library.
+
+The data is MODEL data for a fictional forwarder, company code USMODEL, from the fictional Kinward
+Freight case of Control Before Scale. Every customer, shipment, invoice and amount is invented.
+The exports are synthetic files in the layout that the kit defines for exports from CargoWise.
+
+CargoWise is a trademark of WiseTech Global. This tool is not affiliated with or endorsed by
+WiseTech Global.
