@@ -8,6 +8,10 @@ Status: `alpha` · Python 3.11 to 3.13 · Runs module M07 of [Control Before Sca
 
 ## Try it in five minutes
 
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/philipp-gandolfi/cargovault-kpi-reconciliation?quickstart=1)
+
+**No install:** open a codespace, wait until the terminal is ready (about two minutes), then run `cargovault-reconcile run`. A codespace runs on the free monthly hours of your own GitHub account.
+
 With [uv](https://docs.astral.sh/uv/), which also fetches a suitable Python if you do not have one:
 
 ```sh
