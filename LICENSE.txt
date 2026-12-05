@@ -21,7 +21,7 @@ LicenseRef-GandolfiInsight-Company.
 
 COMPANY LICENSE
 
-1. Licensor. Gandolfi Insight, Pratteln, Switzerland.
+1. Licensor. Gandolfi Insight, Basel, Switzerland.
 
 2. Licensee. The company that acquired this kit under a written agreement with Gandolfi Insight,
    together with the companies it controls, that control it or that are under common control with
