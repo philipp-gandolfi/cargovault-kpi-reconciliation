@@ -2,7 +2,7 @@ NOTICE
 CargoVault KPI Reconciliation · Gandolfi Insight · December 2026
 
 The tool downloads Control Before Scale (https://github.com/philipp-gandolfi/control-before-scale)
-at commit 90883d405226d02b1092b5f446eacdf20e240d92 and runs the two reference calculations of
+at commit 5518a32062654de63510dc00ce22b0c8cca06503 and runs the two reference calculations of
 module M07 Every Number Has a Home from there, unchanged, on the module's MODEL sample data. No
 code or data of the kit is copied into this repository; the example reports in examples/ name
 files, lines and figures of that data. Before it runs, the tool checks every sample-data file
