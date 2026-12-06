@@ -6,6 +6,11 @@ reproduced below unchanged. Module M07 of Control Before Scale, whose reference 
 MODEL data the tool downloads at run time, is not part of this repository and remains under the
 same license.
 
+The license text was written for the whole kit. Its references to kit folders such as
+03_Modules/M09_Conformance_Kit, and the Apache License 2.0 that covers the conformance kit
+there, concern the kit, not this repository. No file in this repository is under the Apache
+License 2.0.
+
 ----------------------------------------------------------------------------------------------
 
 LICENSE

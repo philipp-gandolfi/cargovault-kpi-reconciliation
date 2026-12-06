@@ -18,7 +18,7 @@ from dataclasses import dataclass
 from pathlib import Path, PurePosixPath
 
 REPOSITORY = "philipp-gandolfi/control-before-scale"
-COMMIT = "90883d405226d02b1092b5f446eacdf20e240d92"
+COMMIT = "5518a32062654de63510dc00ce22b0c8cca06503"
 EDITION = "Edition 1.0"
 SAMPLE = "03_Modules/M07_Every_Number_Has_a_Home/09_Sample_Data"
 #: SHA-256 of the 222 sample-data lines of SHA256SUMS.txt at COMMIT, sorted by file name.

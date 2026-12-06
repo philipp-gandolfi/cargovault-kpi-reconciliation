@@ -6,7 +6,7 @@ The August shipment export lists one departed FCL house twice.
 |---|---|
 | Data | scenario `duplicate`, built from the kit's MODEL exports |
 | Changed on purpose | CW_Shipments_PILOTUSMODEL_ASOF_20260904T110000Z.csv: line 172 (S2600519, 3 TEU) repeated as line 173 |
-| Kit | Control Before Scale Edition 1.0 (commit 90883d4): M07 sample data, 222 files verified against SHA256SUMS.txt |
+| Kit | Control Before Scale Edition 1.0 (commit 5518a32): M07 sample data, 222 files verified against SHA256SUMS.txt |
 | Reports | August, September and October 2026: 12 measures each, 36 released figures |
 
 ## Verdict

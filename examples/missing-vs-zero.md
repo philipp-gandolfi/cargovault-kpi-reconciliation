@@ -6,7 +6,7 @@ The August finance export lost one revenue amount and carries one genuine zero-a
 |---|---|
 | Data | scenario `missing-vs-zero`, built from the kit's MODEL exports |
 | Changed on purpose | CW_Finance_PILOTUSMODEL_P202608_ASOF_20260904T111500Z.csv: line 11 (FL00003611) has empty amount fields, originally 697.17 USD<br>CW_Finance_PILOTUSMODEL_P202608_ASOF_20260904T111500Z.csv: line 610 (FL99999901) is a new revenue line of 0.00 USD, announced in CW_ExportControls_PILOTUSMODEL_ASOF_20260904T111500Z.csv (ExpectedRows + 1) |
-| Kit | Control Before Scale Edition 1.0 (commit 90883d4): M07 sample data, 222 files verified against SHA256SUMS.txt |
+| Kit | Control Before Scale Edition 1.0 (commit 5518a32): M07 sample data, 222 files verified against SHA256SUMS.txt |
 | Reports | August, September and October 2026: 12 measures each, 36 released figures |
 
 ## Verdict
